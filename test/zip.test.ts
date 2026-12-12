@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { deflateRawSync } from "node:zlib";
 
-import { makeZip } from "./fixtures";
 import { crc32 } from "../src/nitro/crc";
 import { readZip, readZipEntries } from "../src/patch/zip";
+import { makeZip } from "./fixtures";
 
 interface EntryOptions {
   name?: Buffer;

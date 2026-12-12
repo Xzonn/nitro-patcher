@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { createRom } from "./fixtures";
 import { NDSFile } from "../src/nitro-helper";
+import { createRom } from "./fixtures";
 
 test("repacking preserves FAT entries that have no filename or overlay", () => {
   const source = createRom();

@@ -3,7 +3,6 @@ import { zipSync } from "fflate";
 
 import { hashDigest } from "#nitro-runtime";
 
-import { decodeXdelta } from "./xdelta";
 import { bytes } from "../nitro/binary";
 import { crc16 } from "../nitro/crc";
 import { decryptSecureArea, encryptSecureArea } from "../nitro/crypto";
@@ -12,6 +11,7 @@ import { Header } from "../nitro/header";
 import { NDSFile } from "../nitro/nds-file";
 import { patchBuffer } from "../nitro-patch-helper";
 import type { PatchMetadata, PatchOptions } from "../nitro-patch-helper";
+import { decodeXdelta } from "./xdelta";
 
 export interface CreatePatchOptions extends PatchOptions {
   metadata?: Omit<PatchMetadata, "formatVersion">;

@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 import test from "node:test";
 
-import { createRom } from "./fixtures";
 import { NDSFile } from "../src/nitro/nds-file";
+import { createRom } from "./fixtures";
 
 const hmacKey = Buffer.from(
   "2106c0deba98ce3fa692e39d46f2ed0176e3cc08562363facad4ecdf9a6278348f6d633cfe22ca9220889723d2cfaec232678dfeca836498acfd3e3787465824",
