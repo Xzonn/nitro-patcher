@@ -1,6 +1,6 @@
 {
   "name": "nitro-patcher",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Native Node.js Nintendo DS ROM reader, repacker and ZIP/Xdelta patcher",
   "type": "module",
   "engines": {
@@ -94,9 +94,9 @@
   },
   "dependencies": {
     "@xzonn/xdelta3-wasm": "1.1.2",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "iconv-lite": "0.7.3",
     "markdansi": "0.3.3",
-    "node-forge": "1.5.0"
+    "node-forge": "^1.7.0"
   }
 }
